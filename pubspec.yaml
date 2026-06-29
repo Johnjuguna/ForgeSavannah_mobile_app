@@ -1,0 +1,94 @@
+name: forgesavannah
+description: ForgeSavannah Kenya Healthcare Mobile App
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+  flutter: ">=3.44.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+       # ← add this
+
+
+  # State management
+  flutter_bloc: ^9.1.0
+  bloc: ^9.0.0
+  equatable: ^2.0.5
+  dartz: ^0.10.1
+
+  # Navigation
+  go_router: ^17.3.0
+
+  # HTTP + API
+  dio: ^5.8.0
+  retrofit: ^4.4.1
+  dio_smart_retry: ^7.0.1
+  connectivity_plus: ^7.1.1
+
+  # Offline storage — manual TypeAdapters, no hive_generator needed
+  hive_flutter: ^1.1.0
+  hive: ^2.2.3
+
+  # Security
+  flutter_secure_storage: ^10.3.1
+  local_auth: ^3.0.1
+
+  # Code generation + immutability
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+
+  # Dependency injection
+  get_it: ^9.2.1
+  injectable: ^3.0.0
+  http: ^1.2.0
+
+  # UI
+  flutter_screenutil: ^5.9.3
+  cached_network_image: ^3.4.1
+  image_picker: ^1.1.2
+  intl: ^0.20.2
+  timeago: ^3.7.0
+  flutter_slidable: ^4.0.3
+  mobile_scanner: ^5.2.3
+  qr_flutter: ^4.1.0
+  signature: ^6.3.0
+  pdf: ^3.11.2
+  printing: ^5.14.2
+  lottie: ^3.3.1
+
+  cupertino_icons: ^1.0.8
+  flutter_native_splash: ^2.4.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bloc_test: ^10.0.0
+  mocktail: ^1.0.4
+  build_runner: ^2.4.14
+  freezed: ^3.2.5
+  json_serializable: ^6.9.4
+  retrofit_generator: ^10.2.7
+  injectable_generator: ^3.0.2
+  very_good_analysis: ^10.3.0
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/icons/
+
+
+flutter_native_splash:
+  color: "#14532D"
+  image: assets/images/splash_logo.png
+  android_12:
+    color: "#14532D"
+    image: assets/images/splash_logo.png
+  web: false
